@@ -1,0 +1,15 @@
+# PREVIEW ONLY — temporary static frontend while Netlify team is paused.
+# Does not manage the FilmForge API. Never point this at prod.
+services:
+  - type: web
+    runtime: static
+    name: ffas-unified-preview-web
+    buildCommand: "true"
+    staticPublishPath: dist
+    routes:
+      - type: rewrite
+        source: /manifest.webmanifest
+        destination: /manifest-live.webmanifest
+      - type: rewrite
+        source: /*
+        destination: /index.html

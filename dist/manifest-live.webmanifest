@@ -1,0 +1,24 @@
+{
+  "name": "FilmForge Live Studio",
+  "short_name": "FF Live",
+  "description": "Photoreal live-action productie — obsidian workstation voor commercials en speelfilm.",
+  "lang": "nl-NL",
+  "dir": "ltr",
+  "id": "/live",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#131317",
+  "theme_color": "#131317",
+  "categories": ["entertainment", "productivity", "photo"],
+  "icons": [
+    { "src": "/live-brand/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/live-brand/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/live-brand/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Nieuw live project", "url": "/live/nieuw", "icons": [{ "src": "/live-brand/icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Mobiel dashboard", "url": "/live/companion", "icons": [{ "src": "/live-brand/icons/icon-192.png", "sizes": "192x192" }] }
+  ]
+}

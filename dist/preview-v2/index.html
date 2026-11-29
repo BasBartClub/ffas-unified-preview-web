@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="nl" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>FilmForge · Jouw verhaal op het grote doek</title>
+<meta name="description" content="FilmForge: één platform voor animatie en live-action. Bible Studio met AI-architect, render farm met 720p-master, bioscoop, community en awards.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#1b0f45">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="preload" href="fonts/material-symbols-subset.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+<link rel="modulepreload" href="js/app.js">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<canvas id="cosmos" aria-hidden="true"></canvas>
+<div class="veil" aria-hidden="true"></div>
+<div id="root"></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript><p style="padding:40px;color:#fff">FilmForge needs JavaScript.</p></noscript>
+<script type="module" src="js/app.js"></script>
+<script>addEventListener("load",()=>{const go=()=>import("./js/cosmos.js").catch(()=>{});"requestIdleCallback" in window?requestIdleCallback(go,{timeout:1200}):setTimeout(go,300)})</script>
+</body>
+</html>
