@@ -1,6 +1,16 @@
 <!doctype html>
 <html lang="nl">
   <head>
+    <script>
+      (function () {
+        try {
+          var u = new URL(location.href);
+          var r = u.searchParams.get("redirect");
+          if (!r || r.charAt(0) !== "/" || r.indexOf("//") === 0 || r.indexOf("\\") !== -1) return;
+          history.replaceState(null, "", r);
+        } catch (e) {}
+      })();
+    </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>FilmForge Live Studio</title>

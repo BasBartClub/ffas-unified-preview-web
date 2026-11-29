@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>FilmForge Live Studio</title>
+    <script>
+      (function () {
+        var path = location.pathname + location.search + location.hash;
+        if (path.charAt(0) !== "/" || path.indexOf("//") === 0) path = "/";
+        location.replace("/?redirect=" + encodeURIComponent(path));
+      })();
+    </script>
+  </head>
+  <body>
+    <p>Laden…</p>
+  </body>
+</html>
