@@ -1,18 +1,37 @@
 <!doctype html>
 <html lang="nl">
   <head>
+    <script>
+      (function () {
+        try {
+          var u = new URL(location.href);
+          var r = u.searchParams.get("redirect");
+          if (!r || r.charAt(0) !== "/" || r.indexOf("//") === 0 || r.indexOf("\\") !== -1) return;
+          history.replaceState(null, "", r);
+        } catch (e) {}
+      })();
+    </script>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>FilmForge Live</title>
-    <script>
-      (function () {
-        var path = location.pathname + location.search + location.hash;
-        if (path.charAt(0) !== "/" || path.indexOf("//") === 0) path = "/";
-        location.replace("/?redirect=" + encodeURIComponent(path));
-      })();
-    </script>
+    <meta name="description" content="Jouw verhaal, onze cinema-workflow. Bijbel, shotlist, continuity en master — met je eigen API-sleutel." />
+    <meta name="theme-color" content="#120827" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,300..500,0..1,0&display=block" rel="stylesheet" />
+    <link rel="manifest" href="/manifest-live.webmanifest" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/live-brand/icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="/live-brand/icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="FF Live" />
+    <script type="module" crossorigin src="/assets/index-Drv-mUAB.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-i7Xb9Ga9.css">
   </head>
-  <body>
-    <p>Laden…</p>
+  <body class="bg-background">
+    <noscript>Deze app heeft JavaScript nodig.</noscript>
+    <div id="root"></div>
   </body>
 </html>
