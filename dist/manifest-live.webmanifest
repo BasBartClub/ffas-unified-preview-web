@@ -1,7 +1,7 @@
 {
   "name": "FilmForge Live Studio",
   "short_name": "FF Live",
-  "description": "Photoreal live-action productie — obsidian workstation voor commercials en speelfilm.",
+  "description": "Jouw verhaal, onze cinema-workflow. Bijbel, shotlist, continuity en master — met je eigen API-sleutel.",
   "lang": "nl-NL",
   "dir": "ltr",
   "id": "/live",
@@ -9,8 +9,8 @@
   "scope": "/",
   "display": "standalone",
   "orientation": "any",
-  "background_color": "#131317",
-  "theme_color": "#131317",
+  "background_color": "#120827",
+  "theme_color": "#120827",
   "categories": ["entertainment", "productivity", "photo"],
   "icons": [
     { "src": "/live-brand/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
